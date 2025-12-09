@@ -1,28 +1,28 @@
 def count_words(sentence):
-    
-    characters = len(sentence)
+    # Count characters
+    num_chars = len(sentence)
 
+    # Count words
+    words = sentence.split()
+    num_words = len(words)
 
-    words = len(sentence.split())
-
-    
+    # Count vowels
     vowels = "aeiouAEIOU"
-    vowel_count = 0
+    num_vowels = 0
     for ch in sentence:
         if ch in vowels:
-            vowel_count += 1
+            num_vowels += 1
 
-    return characters, words, vowel_count
+    return num_chars, num_words, num_vowels
 
 
-
+# Main program
 sentence = input("Enter a sentence: ")
 
-characters, words, vowels = count_words(sentence)
+chars, words, vowels = count_words(sentence)
 
-print("\n----- RESULT -----")
-print("Sentence :", sentence)
-print("Characters:", characters)
-print("Words     :", words)
-print("Vowels    :", vowels)
-print("------------------")
+print("\n--- Result ---")
+print("Characters:", chars)
+print("Words:", words)
+print("Vowels:", vowels)
+print("--------------")
